@@ -70,7 +70,9 @@ paths:
               properties:
                 url:
                   type: string
-                  description: The URL of the website to convert to text
+                  description: >-
+                    The URL of the website to convert to text; without a scheme,
+                    https:// is assumed
               required:
                 - url
 components:
