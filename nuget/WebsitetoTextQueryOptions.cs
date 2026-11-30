@@ -11,7 +11,7 @@ namespace APIVerve.API.WebsitetoText
     public class WebsitetoTextQueryOptions
     {
         /// <summary>
-        /// The URL of the website to convert to text
+        /// The URL of the website to convert to text; without a scheme, https:// is assumed
         /// </summary>
         [JsonProperty("url")]
         public string Url { get; set; }
